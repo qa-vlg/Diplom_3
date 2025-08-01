@@ -1,0 +1,1 @@
+{"uuid": "f74385fa-14f7-4be2-947a-39c1203a6ed3", "children": ["c124b86a-bca5-4f4c-8e52-2d67a8ccf411"], "befores": [{"name": "orders_feed_page", "status": "passed", "steps": [{"name": "Нажимаем на Ленту Заказов", "status": "passed", "start": 1754030584487, "stop": 1754030584680}], "start": 1754030584487, "stop": 1754030584680}], "start": 1754030584487, "stop": 1754030595708}
