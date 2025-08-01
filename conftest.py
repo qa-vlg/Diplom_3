@@ -85,7 +85,6 @@ def pwd_reset_page(driver, home_page):
 @pytest.fixture
 def user_profile_page(driver, login_page):
     u_page = UserProfilePage(driver)
-    #u_page.click_on_profile_button()
     return u_page
 
 @pytest.fixture
